@@ -1,0 +1,6 @@
+﻿ {"CollegeName": "Auckland University of Technology",
+      "Country": "New Zealand",
+      "Title": "B.Tech",
+      "Degree": "<script>alert('XSS')</script>",
+      "GraduationYear": "2025"
+    }

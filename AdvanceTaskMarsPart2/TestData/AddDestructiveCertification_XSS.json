@@ -1,0 +1,5 @@
+﻿{
+    "CertificateOrAward": "<script>alert('XSS')</script>",
+    "CertifiedFrom": "Amazon",
+    "Year": "2025"
+}

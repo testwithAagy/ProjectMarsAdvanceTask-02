@@ -1,0 +1,308 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="TestData\AddDestructiveCertification_SQLInjection.json" />
+    <None Remove="TestData\AddDuplicateEducation.json" />
+    <None Remove="TestData\AddEducationMaxLengthFields.json" />
+    <None Remove="TestData\AddEducationMissingAnyField.json" />
+    <None Remove="TestData\AddEducationNumericDegree.json" />
+    <None Remove="TestData\AddEducationNumericUniversity.json" />
+    <None Remove="TestData\AddEducationSpecialCharDegree.json" />
+    <None Remove="TestData\AddEducationSpecialCharUniversity.json" />
+    <None Remove="TestData\AddEducationSQLUniversity.json" />
+    <None Remove="TestData\AddEducationXSSDegree.json" />
+    <None Remove="TestData\AddEmptyDescription.json" />
+    <None Remove="TestData\AddMaxLengthCertificationFields.json" />
+    <None Remove="TestData\AddMaxLengthDescription.json" />
+    <None Remove="TestData\AddMissingAnyCertificationField.json" />
+    <None Remove="TestData\AddNumericCertificate.json" />
+    <None Remove="TestData\AddNumericCertifiedFrom.json" />
+    <None Remove="TestData\AddSpecialCharCertificate.json" />
+    <None Remove="TestData\AddSpecialCharCertifiedFrom.json" />
+    <None Remove="TestData\AddValidDescription.json" />
+    <None Remove="TestData\AddValidDuplicateCertification.json" />
+    <None Remove="TestData\ChangePasswordEmptyFields.json" />
+    <None Remove="TestData\ChangePasswordInvalidCurrent.json" />
+    <None Remove="TestData\ChangePasswordMismatch.json" />
+    <None Remove="TestData\ChangePasswordSameOldAndNew.json" />
+    <None Remove="TestData\ChangePasswordValid.json" />
+    <None Remove="TestData\ChangePasswordVeryLong.json" />
+    <None Remove="TestData\ChangePassword_NoLower.json" />
+    <None Remove="TestData\ChangePassword_NoNumber.json" />
+    <None Remove="TestData\ChangePassword_NoSpecial.json" />
+    <None Remove="TestData\ChangePassword_NoUpper.json" />
+    <None Remove="TestData\ChangePassword_TooShort.json" />
+    <None Remove="TestData\CompleteRequest_Invalid.json" />
+    <None Remove="TestData\CompleteRequest_NotAccepted.json" />
+    <None Remove="TestData\CompleteRequest_Positive.json" />
+    <None Remove="TestData\ExceedMaxDescription.json" />
+    <None Remove="TestData\ManageListingDelete_Invalid.json" />
+    <None Remove="TestData\ManageListingEdit_BothEmpty.json" />
+    <None Remove="TestData\ManageListingEdit_EmptyDesc.json" />
+    <None Remove="TestData\ManageListingEdit_EmptyTitle.json" />
+    <None Remove="TestData\ManageListingEdit_ShortValues.json" />
+    <None Remove="TestData\ManageListingEdit_SqlInjection.json" />
+    <None Remove="TestData\ManageListingEdit_Xss.json" />
+    <None Remove="TestData\ManageListingToggle_Invalid.json" />
+    <None Remove="TestData\ManageListingView_Empty.json" />
+    <None Remove="TestData\ManageListingView_Invalid.json" />
+    <None Remove="TestData\ManageListing_Disable.json" />
+    <None Remove="TestData\ManageListing_Enable.json" />
+    <None Remove="TestData\ManageListing_Updated.json" />
+    <None Remove="TestData\ReceivedRequest_Decline_Negative.json" />
+    <None Remove="TestData\ReceivedRequest_Decline_Positive.json" />
+    <None Remove="TestData\ReceivedRequest_Invalid.json" />
+    <None Remove="TestData\ReceivedRequest_Positive.json" />
+    <None Remove="TestData\ScriptInjectionDescription.json" />
+    <None Remove="TestData\SentRequest_Complete_NonExisting.json" />
+    <None Remove="TestData\SentRequest_Complete_Positive.json" />
+    <None Remove="TestData\SentRequest_Review_Negative.json" />
+    <None Remove="TestData\SentRequest_Review_Positive.json" />
+    <None Remove="TestData\SentRequest_Withdraw_Positive.json" />
+    <None Remove="TestData\SpecialCharsDescription.json" />
+    <None Remove="TestData\SpecialCharStartDescription.json" />
+  </ItemGroup>
+
+ 
+
+
+  
+
+  
+
+  
+
+  <ItemGroup>
+    <Content Include="TestData\AddDestructiveCertification_XSS.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddDuplicateEducation.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddEducationMaxLengthFields.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddEducationMissingAnyField.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddEducationNumericDegree.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddEducationNumericUniversity.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddEducationSpecialCharDegree.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddEducationSpecialCharUniversity.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddEducationSQLUniversity.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddEducationXSSDegree.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddEmptyDescription.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddMaxLengthCertificationFields.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddMaxLengthDescription.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddMissingAnyCertificationField.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddNumericCertificate.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddNumericCertifiedFrom.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddSpecialCharCertificate.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddSpecialCharCertifiedFrom.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddValidCertification.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddValidDescription.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddValidEducation.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="TestData\AddDestructiveCertification_SQLInjection.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\AddValidDuplicateCertification.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ChangePasswordEmptyFields.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ChangePasswordInvalidCurrent.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ChangePasswordMismatch.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ChangePasswordSameOldAndNew.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ChangePasswordValid.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ChangePasswordVeryLong.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ChangePassword_NoLower.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ChangePassword_NoNumber.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ChangePassword_NoSpecial.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ChangePassword_NoUpper.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ChangePassword_TooShort.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\CompleteRequest_Invalid.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\CompleteRequest_NotAccepted.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\CompleteRequest_Positive.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ExceedMaxDescription.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListingDelete_Invalid.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListingEdit_BothEmpty.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListingEdit_EmptyDesc.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListingEdit_EmptyTitle.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListingEdit_ShortValues.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListingEdit_SqlInjection.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListingEdit_Xss.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListingToggle_Invalid.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListingView_Empty.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListingView_Invalid.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListingView_Positive.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListing_Disable.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListing_Enable.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ManageListing_Updated.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ReceivedRequest_Decline_Negative.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ReceivedRequest_Decline_Positive.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ReceivedRequest_Invalid.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ReceivedRequest_Positive.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\ScriptInjectionDescription.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\SentRequest_Complete_NonExisting.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\SentRequest_Complete_Positive.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\SentRequest_Review_Negative.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\SentRequest_Review_Positive.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\SentRequest_Withdraw_Positive.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\SpecialCharsDescription.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="TestData\SpecialCharStartDescription.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.0" />
+    <PackageReference Include="DotNetSeleniumExtras.WaitHelpers" Version="3.11.0" />
+    <PackageReference Include="ExtentReports" Version="5.0.4" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.2" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.2" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.8.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="NUnit" Version="3.14.0" />
+    <PackageReference Include="NUnit.Analyzers" Version="3.9.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.5.0" />
+    <PackageReference Include="Reqnroll" Version="3.3.3" />
+    <PackageReference Include="Reqnroll.NUnit" Version="3.3.3" />
+    <PackageReference Include="Reqnroll.Tools.MsBuild.Generation" Version="3.3.3" />
+    <PackageReference Include="Selenium.Support" Version="4.40.0" />
+    <PackageReference Include="Selenium.WebDriver" Version="4.40.0" />
+    <PackageReference Include="Selenium.WebDriver.ChromeDriver" Version="144.0.7559.13300" />
+    <PackageReference Include="WebDriverManager" Version="2.17.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="NUnit.Framework" />
+  </ItemGroup>
+
+	
+
+</Project>

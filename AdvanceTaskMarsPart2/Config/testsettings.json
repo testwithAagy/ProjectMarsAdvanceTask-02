@@ -1,0 +1,16 @@
+﻿
+
+{
+  "Browser": {
+    "Type": "chrome",
+    "Headless": false,
+    "TimeoutSeconds": 10
+  },
+  "Report": {
+    "Path": "Reports",
+    "Title": "Mars Automation Execution Report"
+  },
+  "Environment": {
+    "BaseUrl": "http://localhost:5000"
+  }
+}

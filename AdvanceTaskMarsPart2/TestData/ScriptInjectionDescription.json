@@ -1,0 +1,3 @@
+﻿{
+  "Description": "<script>alert('test');</script> This is a safe description."
+}
