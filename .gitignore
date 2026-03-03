@@ -1,0 +1,13 @@
+# Windows
+Thumbs.db
+*.log
+
+# Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Others
+*.tmp
